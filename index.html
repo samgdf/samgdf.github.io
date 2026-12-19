@@ -756,7 +756,7 @@
     // ---------- Input ----------
     function press(btn) {
       if (!dialog.hidden) return closeOrFinish();
-      if (btn === 'a' && !player.moving) interact();
+      if (!player.moving) interact();   // A and B both interact
     }
     // Dismiss a message right away, even mid-typing
     function closeDialog() {
